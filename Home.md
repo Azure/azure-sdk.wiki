@@ -4,4 +4,4 @@ This wiki captures historical discussions from the Architecture Board.  Going fo
 
 Each page contains a link to the video recording.  All videos are Microsoft Internal only.
 
-* [Naming of supporting types]
+* [[Naming of supporting types]]
